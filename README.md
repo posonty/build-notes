@@ -8,6 +8,7 @@ I'm Posonty. I build my own apps with AI and write about what breaks: the setup,
 | --- | --- | --- |
 | [My app said the TikTok draft was delivered. It wasn't.](notes/tiktok-draft-not-delivered.md) | TikTok Content Posting API, inbox drafts, status polling | Dec 31, 2026 |
 | [More views after a new title? That doesn't mean the title worked.](notes/youtube-title-change-control.md) | YouTube Analytics API, comparing a video with a control group | Dec 31, 2026 |
+| [Rebuilding the view curve of videos that were hidden for a year](notes/youtube-hidden-video-curve.md) | YouTube Analytics API, daily history, joining two data sources | Dec 31, 2026 |
 
 ## Did the same thing happen to you?
 
