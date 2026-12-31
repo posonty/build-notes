@@ -7,6 +7,7 @@ I'm Posonty. I build my own apps with AI and write about what breaks: the setup,
 | Note | What it covers | Date |
 | --- | --- | --- |
 | [My app said the TikTok draft was delivered. It wasn't.](notes/tiktok-draft-not-delivered.md) | TikTok Content Posting API, inbox drafts, status polling | Dec 31, 2026 |
+| [More views after a new title? That doesn't mean the title worked.](notes/youtube-title-change-control.md) | YouTube Analytics API, comparing a video with a control group | Dec 31, 2026 |
 
 ## Did the same thing happen to you?
 
