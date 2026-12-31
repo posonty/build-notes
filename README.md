@@ -1,0 +1,13 @@
+# Build notes
+
+I'm Posonty. I build my own apps with AI and write about what breaks: the setup, the bug and the fix.
+
+## Notes
+
+| Note | What it covers | Date |
+| --- | --- | --- |
+| [My app said the TikTok draft was delivered. It wasn't.](notes/tiktok-draft-not-delivered.md) | TikTok Content Posting API, inbox drafts, status polling | Dec 31, 2026 |
+
+## Did the same thing happen to you?
+
+Open an [issue](https://github.com/posonty/build-notes/issues) and tell me what you saw. Please leave out your tokens, keys and upload URLs.
